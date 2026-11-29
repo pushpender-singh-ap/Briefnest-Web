@@ -32,8 +32,8 @@ const steps = [
     text: "The first time you record, macOS asks for Microphone and Screen & System Audio Recording access. Screen recording takes effect after reopening the app.",
   },
   {
-    title: "Pick your AI and transcription",
-    text: "Choose a signed-in agent or local model for notes and chat, and Apple’s on-device recognition, a local model or a cloud service for transcription.",
+    title: "Set up your workspace",
+    text: "The guided tour shows you where to record and choose an AI for notes and chat. Transcription starts with Apple speech on your Mac. To use another engine, open Transcription settings.",
   },
 ];
 

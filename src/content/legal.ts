@@ -24,8 +24,8 @@ export const privacyPage = {
   status: "Draft for legal review",
   statusNote:
     "This page describes how Briefnest and this website handle data today. It was written from the product’s own privacy audit and has not been reviewed by a lawyer. It is not yet a final privacy policy.",
-  updated: "2026-11-26",
-  lead: "Briefnest is a Mac app that keeps your meetings and project memory in files on your Mac. Data leaves the Mac only when you use a feature that needs a service you chose.",
+  updated: "2026-11-29",
+  lead: "Briefnest keeps your meetings and project memory in files on your Mac. Your AI and connector settings determine which services receive workspace content. The app also checks GitHub for software updates.",
   blocks: [
     {
       heading: "This website",
@@ -67,6 +67,8 @@ export const privacyPage = {
       list: [
         "AI notes and chat send the relevant text to the AI provider you selected. With Claude Code, Codex or another cloud provider that means their service; with Ollama or LM Studio it stays on your Mac.",
         "Cloud transcription, if you choose Deepgram, ElevenLabs or an OpenAI-compatible endpoint, sends short chunks of audio to that service.",
+        "If you choose a local speech model by its Hugging Face link, Briefnest contacts Hugging Face to download the model files. Transcription then runs on your Mac.",
+        "Briefnest requests public release information from GitHub on launch, daily while open and when you choose Check for Updates. These requests contain no workspace or meeting content.",
         "Repository sync calls the GitHub or GitLab API for the repositories you connect.",
         "Each connector has an AI reading switch. Jira and Multica also have a switch for suggesting changes. Sensitive-data masking is on by default and replaces recognized passwords, access tokens and other sensitive patterns before AI processing.",
         "A connected MCP agent can use the workspace material it reads with its own provider. Mail access and asking the running Briefnest app to answer with its AI have separate opt-ins. Recognized sensitive data is always masked for MCP and cloud embeddings.",
@@ -74,7 +76,7 @@ export const privacyPage = {
       ],
       after: [
         "For local processing, choose on-device transcription, local models for chat and search, and leave external connectors, agent access and team publishing off.",
-        "The app itself has no analytics, crash reporting or other phone-home.",
+        "Briefnest does not collect usage analytics or crash reports.",
       ],
     },
     {

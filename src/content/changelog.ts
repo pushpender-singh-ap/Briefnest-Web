@@ -15,6 +15,40 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "0.3.0",
+    date: "2026-11-29",
+    title: "Apple speech by default and a guided tour",
+    summary:
+      "Briefnest now uses Apple’s on-device speech recognition by default for recordings and imports. A guided tour shows you how to set up a workspace, record a meeting and review what came out of it.",
+    groups: [
+      {
+        title: "Transcription and setup",
+        items: [
+          "Choose a language in Transcription settings or from the menu bar. To use another speech model, choose a supported Core ML model on your Mac or paste its Hugging Face link to download it once.",
+          "Create a workspace from the guided tour and see where to record, search and review changes. Skip the tour at any step and reopen it from the gear menu with Take the Tour.",
+        ],
+      },
+      {
+        title: "Notes and tracker suggestions",
+        items: [
+          "Keep working while AI writes a notes draft. Other open views stay responsive as the text comes in.",
+          "Overlapping Jira and Multica suggestions are filtered against work already waiting in Review. Turn off new issue suggestions for either tracker and keep receiving proposed updates to existing issues.",
+          "Background suggestions appear in Review, with a link back to the source meeting when available.",
+        ],
+      },
+      {
+        title: "App updates",
+        items: [
+          "Briefnest checks GitHub for new releases on launch and daily while open. When an update is available, open the release notes, download the DMG or skip that version. You can also choose Check for Updates… from the Briefnest menu.",
+        ],
+      },
+    ],
+    limits: [
+      "On-device Apple speech languages depend on your Mac. Local model imports require a supported FluidAudio Core ML model.",
+      "This Apple Silicon build requires macOS 15 or later and expires on 29 December 2026 at 11:25:19 UTC.",
+    ],
+  },
+  {
     version: "0.2.0",
     date: "2026-11-26",
     title: "From a meeting to the right ticket",

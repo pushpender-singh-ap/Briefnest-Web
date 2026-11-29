@@ -16,13 +16,13 @@
  */
 import type { PublishedRelease } from "@/lib/release";
 
-export const releaseVersion = "0.2.0";
+export const releaseVersion = "0.3.0";
 export const releasesUrl = "https://github.com/pushpender-singh-ap/Briefnest-Web/releases";
 
 export const publishedRelease: PublishedRelease | null = {
   url: `${releasesUrl}/download/v${releaseVersion}/Briefnest-${releaseVersion}-arm64.dmg`,
-  expires: "2026-12-25T17:15:19Z",
-  sha256: "b165cffacecc1f69f846cba4792f8d73cc8a342b5f8c38b6eb18d6223c4cb8af",
-  sizeBytes: 70_827_519,
-  released: "2026-11-26",
+  expires: "2026-12-29T11:25:19Z",
+  sha256: "f833163159c47758eaeff2e59b925b80e167f769b9f8e1d3a4bdcfe0b862f0e0",
+  sizeBytes: 65_864_355,
+  released: "2026-11-29",
 };

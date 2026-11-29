@@ -46,7 +46,7 @@ export const faqs: Faq[] = [
     id: "transcription",
     question: "Which transcription options are available?",
     answer: [
-      "On your Mac: Apple’s on-device speech recognition, in the languages your Mac supports, or a local Core ML model (Underdog Bark, English only) that you install separately.",
+      "Briefnest uses Apple’s on-device speech recognition by default, in the languages your Mac supports. To use another model, choose a supported FluidAudio Core ML model on disk or paste its Hugging Face link in Transcription settings. Briefnest downloads that model once and runs it on your Mac.",
       "In the cloud, if you choose: Deepgram, ElevenLabs or any OpenAI-compatible transcription endpoint you configure. With a cloud engine, audio is sent to that service. Speaker separation runs on your Mac either way.",
     ],
   },

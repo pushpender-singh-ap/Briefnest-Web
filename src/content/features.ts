@@ -36,7 +36,7 @@ export const chapters: FeatureChapter[] = [
       { title: "Automatic detection is opt-in", text: "When you turn it on, recording starts a few seconds after a call begins and stops shortly after it ends. A notification says when it starts." },
       { title: "Separate sources", text: "Meeting audio and your microphone are captured as separate sources, so your own voice is labelled even before speakers are separated." },
       { title: "Survives device changes", text: "Plugging in headphones or connecting AirPods mid-call doesn’t stop the recording. After sleep or a lost signal, capture pauses and you choose when to resume." },
-      { title: "On-device or cloud transcription", text: "Apple’s on-device recognition, a local Core ML model (Underdog Bark, English) that you install, or Deepgram, ElevenLabs or an OpenAI-compatible endpoint." },
+      { title: "On-device or cloud transcription", text: "Apple speech runs on your Mac by default. Choose a supported FluidAudio Core ML model from disk or Hugging Face, or connect Deepgram, ElevenLabs or an OpenAI-compatible endpoint." },
       { title: "Language detection for recordings", text: "Imports and finished recordings can detect the spoken language piece by piece, and you can transcribe a saved recording again in another language." },
       { title: "Speaker separation", text: "Voices are separated on your Mac, live and for recordings. Briefnest suggests names from introductions and your team list; nothing is renamed until you confirm." },
       { title: "Screen snapshots with text recognition", text: "Still snapshots of the screen when it changes, every 10 seconds by default and up to 200 per meeting, read on your Mac with Apple’s Vision framework." },
