@@ -40,6 +40,9 @@ export function LegalDocument({ title, status, statusNote, updated, lead, blocks
               {block.paragraphs?.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
+              {block.contactEmail && (
+                <p>For privacy questions, email <a className="link" href={`mailto:${block.contactEmail}`}>{block.contactEmail}</a>.</p>
+              )}
               {block.list && (
                 <ul>
                   {block.list.map((item) => (

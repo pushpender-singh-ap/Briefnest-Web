@@ -34,6 +34,8 @@ const env = withPublishedRelease({
   VERCEL_ENV: process.env.VERCEL_ENV,
 }, publishedRelease);
 
+export const contactEmail = env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "contact@ability.ninja";
+
 export const brand = {
   name: "Briefnest",
   tagline: "Where conversations connect to the work.",
@@ -91,6 +93,7 @@ export const nav: readonly NavItem[] = [
   { label: "How It Works", href: "/#how-it-works" },
   { label: "Download", href: "/download" },
   { label: "FAQ", href: "/#faq" },
+  { label: "Contact us", href: "#contact" },
 ];
 
 export const footerNav: readonly { title: string; links: readonly NavItem[] }[] = [

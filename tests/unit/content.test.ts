@@ -32,7 +32,11 @@ describe("navigation", () => {
 
   it.each(links)("$label ($href) leads to a page or section that exists", ({ href }) => {
     const [path, hash] = href.split("#");
-    expect(routes as readonly string[]).toContain(path || "/");
+    if (!path) {
+      expect(hash).toBe("contact"); // The shared footer is on every page.
+      return;
+    }
+    expect(routes as readonly string[]).toContain(path);
     if (hash) {
       expect(path).toBe("/");
       expect(homeSections).toContain(hash);
@@ -40,7 +44,7 @@ describe("navigation", () => {
   });
 
   it("has the header items the brief asks for, in order", () => {
-    expect(nav.map((item) => item.label)).toEqual(["Product", "Features", "How It Works", "Download", "FAQ"]);
+    expect(nav.map((item) => item.label)).toEqual(["Product", "Features", "How It Works", "Download", "FAQ", "Contact us"]);
   });
 
   it("gives every home section a unique anchor", () => {

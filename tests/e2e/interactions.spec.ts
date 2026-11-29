@@ -133,6 +133,8 @@ test.describe("the film", () => {
 });
 
 test.describe("navigation", () => {
+  const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "contact@ability.ninja";
+
   test("the header reaches every page and section", async ({ page, isMobile }) => {
     test.skip(isMobile, "Phones use the menu sheet; see the next test.");
     await page.goto("/");
@@ -156,6 +158,12 @@ test.describe("navigation", () => {
     await nav.getByRole("link", { name: "Download" }).click();
     await expect(page).toHaveURL(/\/download$/);
 
+    await nav.getByRole("link", { name: "Contact us" }).click();
+    await expect(page).toHaveURL(/\/download#contact$/);
+    const email = page.getByRole("contentinfo").getByRole("link", { name: contactEmail, exact: true });
+    await expect(email).toBeInViewport();
+    await expect(email).toHaveAttribute("href", `mailto:${contactEmail}`);
+
     await header.getByRole("link", { name: "Get Briefnest" }).click();
     await expect(page).toHaveURL(/\/download$/);
     await header.getByRole("link", { name: "Briefnest home" }).click();
@@ -170,7 +178,7 @@ test.describe("navigation", () => {
     const menu = page.getByRole("dialog", { name: "Menu" });
     await expect(menu).toBeVisible();
     await expect(open).toHaveAttribute("aria-expanded", "true");
-    for (const name of ["Product", "Features", "How It Works", "Download", "FAQ"]) await expect(menu.getByRole("link", { name, exact: true })).toBeVisible();
+    for (const name of ["Product", "Features", "How It Works", "Download", "FAQ", "Contact us"]) await expect(menu.getByRole("link", { name, exact: true })).toBeVisible();
     await expect(menu.getByRole("link", { name: "Get Briefnest" })).toBeVisible();
     await expect(menu.getByRole("link", { name: "Watch Demo" })).toBeVisible();
 
@@ -184,6 +192,12 @@ test.describe("navigation", () => {
     await menu.getByRole("link", { name: "Features", exact: true }).click();
     await expect(page).toHaveURL(/\/features$/);
     await expect(page.getByRole("dialog", { name: "Menu" })).toBeHidden();
+
+    await open.click();
+    await menu.getByRole("link", { name: "Contact us" }).click();
+    await expect(menu).toBeHidden();
+    await expect(page).toHaveURL(/\/features#contact$/);
+    await expect(page.getByRole("contentinfo").getByRole("link", { name: contactEmail, exact: true })).toBeInViewport();
 
     await page.getByRole("button", { name: "Open menu" }).click();
     await page.getByRole("dialog", { name: "Menu" }).getByRole("link", { name: "Watch Demo" }).click();

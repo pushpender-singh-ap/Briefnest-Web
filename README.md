@@ -43,7 +43,7 @@ The site needs no configuration: its address is recorded in `src/content/site.ts
 | `NEXT_PUBLIC_DOWNLOAD_SHA256`, `_SIZE_BYTES`, `_RELEASED` | Shown beside the button. |
 | `NEXT_PUBLIC_RELEASE_VERSION` | Version shown across the site. Defaults to `releaseVersion` in `src/content/release.ts`. |
 | `NEXT_PUBLIC_WAITLIST_ENDPOINT` | An HTTPS endpoint for early-access requests. Shows a form while there is no download. |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | Shown as a mailto link when there is no download and no form endpoint. |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | Overrides `contact@ability.ninja` in the footer and privacy page. If set, also accepts early-access requests when there is no download or form endpoint. |
 | `NEXT_PUBLIC_REPOSITORY_URL` | Adds a Source link to the footer. Leave unset while the repository is private. |
 
 ### What the download page shows

@@ -5,17 +5,17 @@
  * docs/audit/PRIVACY.md, docs/SCREEN_CAPTURE.md and the site's own code. The terms page is an outline of what
  * final terms need to cover. Neither has had legal review, and both say so on the page.
  */
-import { deployment } from "./site";
+import { contactEmail, deployment } from "./site";
 
 export interface LegalBlock {
   heading: string;
   paragraphs?: string[];
+  contactEmail?: string;
   list?: string[];
   table?: { head: string[]; rows: string[][] };
   after?: string[];
 }
 
-const contactEmail = deployment.availability.kind === "contact" ? deployment.availability.email : undefined;
 const hasWaitlist =
   deployment.availability.kind === "waitlist" || (deployment.availability.kind === "expired" && deployment.availability.fallback.kind === "waitlist");
 
@@ -107,8 +107,8 @@ export const privacyPage = {
       heading: "Changes and contact",
       paragraphs: [
         "This draft will be replaced by a reviewed policy before Briefnest is offered for sale. The date at the top shows when it last changed.",
-        contactEmail ? `Questions about privacy: ${contactEmail}.` : "A contact address for privacy questions will be published here with the reviewed policy.",
       ],
+      contactEmail,
     },
   ] satisfies LegalBlock[],
 };

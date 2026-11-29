@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Play } from "lucide-react";
 import { FilmTrigger } from "@/components/video/FilmTrigger";
-import { brand, cta, deployment, example, footerNav, product } from "@/content/site";
+import { brand, contactEmail, cta, deployment, example, footerNav, product } from "@/content/site";
 import { Logo } from "./Logo";
 
 export function Footer() {
@@ -20,6 +20,12 @@ export function Footer() {
               <Play className="size-3 fill-current" aria-hidden="true" />
               {cta.film.hero}
             </FilmTrigger>
+            <section id="contact" aria-labelledby="contact-heading" className="mt-6">
+              <h2 id="contact-heading" className="t-eyebrow is-plain">Contact us</h2>
+              <address className="not-italic">
+                <a className="link inline-flex min-h-11 items-center" href={`mailto:${contactEmail}`}>{contactEmail}</a>
+              </address>
+            </section>
           </div>
 
           <nav aria-label="Footer" className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3">
