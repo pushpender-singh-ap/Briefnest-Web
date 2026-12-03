@@ -38,7 +38,7 @@ export const chapters: FeatureChapter[] = [
       { title: "Survives device changes", text: "Plugging in headphones or connecting AirPods mid-call doesn’t stop the recording. After sleep or a lost signal, capture pauses and you choose when to resume." },
       { title: "On-device or cloud transcription", text: "Apple speech runs on your Mac by default. Choose a supported FluidAudio Core ML model from disk or Hugging Face, or connect Deepgram, ElevenLabs or an OpenAI-compatible endpoint." },
       { title: "Language detection for recordings", text: "Imports and finished recordings can detect the spoken language piece by piece, and you can transcribe a saved recording again in another language." },
-      { title: "Speaker separation", text: "Voices are separated on your Mac, live and for recordings. Briefnest suggests names from introductions and your team list; nothing is renamed until you confirm." },
+      { title: "Speaker separation", text: "Voices are separated on your Mac, live and for recordings. Before writing notes, Briefnest names the speakers it can identify from the conversation, your profile and your team list. You can rename anyone later." },
       { title: "Screen snapshots with text recognition", text: "Still snapshots of the screen when it changes, every 10 seconds by default and up to 200 per meeting, read on your Mac with Apple’s Vision framework." },
       { title: "Recordings up to four hours", text: "Import audio or video files. A truncated file is salvaged and marked partial instead of failing. Video imports sample the shared screen too." },
     ],

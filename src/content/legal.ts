@@ -24,7 +24,7 @@ export const privacyPage = {
   status: "Draft for legal review",
   statusNote:
     "This page describes how Briefnest and this website handle data today. It was written from the product’s own privacy audit and has not been reviewed by a lawyer. It is not yet a final privacy policy.",
-  updated: "2026-11-29",
+  updated: "2026-12-03",
   lead: "Briefnest keeps your meetings and project memory in files on your Mac. Your AI and connector settings determine which services receive workspace content. The app also checks GitHub for software updates.",
   blocks: [
     {
@@ -52,7 +52,7 @@ export const privacyPage = {
           ["Chat questions, answers and quoted sources", "In local AI history, stored as files or in a SQLite database.", "The question and matching passages go to your chosen AI provider."],
           ["Team list and your profile", "In the app’s archive file.", "Names, roles and nicknames go into notes prompts. Email addresses are not sent."],
           ["Repository data", "In a local search database.", "Fetched from GitHub or GitLab; excerpts can be sent as chat context."],
-          ["Jira and Multica issues", "Synced issue details and links to Briefnest work are kept on your Mac.", "Refreshing reads the connected tracker. Approved AI proposals send the selected change to that tracker."],
+          ["Jira and Multica issues", "Synced issue details and links to Briefnest work are kept on your Mac.", "Refreshing reads the connected tracker. A connected coding agent can read synced issues, including descriptions and attachment links. Approved AI proposals send the selected change to that tracker."],
           ["Project email and attachments", "Selected folders in a local mail database, with attachments stored separately.", "Relevant text can go to your AI provider when mail reading is enabled. MCP mail access needs a separate opt-in. Imported mail is excluded from team-sharing exports."],
           ["Search by meaning", "A local index of the passages used for search.", "Apple, Ollama and LM Studio can process passages on your Mac. A cloud embedding model receives passages and questions when selected."],
           ["Tokens, keys and passphrases", "macOS Keychain.", "Only to the service they belong to."],
@@ -96,6 +96,7 @@ export const privacyPage = {
       heading: "Keeping and deleting data",
       list: [
         "Delete a meeting to remove its transcript, speaker names, notes, screen snapshots, saved audio and AI drafts. You can choose to keep its chats, action items and decisions.",
+        "Delete a workspace to remove its meetings, decisions, action items, chats and recordings, the mail, code and search data imported for it, and its Jira and Multica sign-ins. Briefnest always keeps one workspace, and action items you moved to another workspace stay there.",
         "Delete a chat, a decision, or kept audio and screen images individually. Automatic cleanup of saved audio and images is available and off by default.",
         "Remove a repository to remove its local snapshot and search index.",
         "When disconnecting a mailbox, choose whether to keep or delete its imported messages. History & Search lets you manage AI history and clear the meaning-based search index.",

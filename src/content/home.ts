@@ -125,7 +125,7 @@ export const capture = {
     { title: "Automatic capture, if you want it", text: "Opt in and Briefnest starts when a call begins and stops after it ends. It is off until you turn it on." },
     { title: "Audio and video imports", text: "Bring in recordings up to four hours long. Video imports also sample the shared screen." },
     { title: "Transcription you choose", text: "On your Mac with Apple speech recognition or a local model, or through a cloud speech service you configure." },
-    { title: "Speaker labels", text: "Voices are separated on your Mac. Briefnest suggests names from introductions; you confirm them." },
+    { title: "Speaker labels", text: "Voices are separated on your Mac. Briefnest names the speakers it can identify before writing notes; you can rename anyone." },
     { title: "Screen snapshots, read on device", text: "Still snapshots when the screen changes, with their text recognized on your Mac for notes and chat." },
   ],
   note: "What Briefnest can capture depends on the macOS permissions you grant (Microphone, Screen & System Audio Recording), your settings and the call app. Recording laws differ by place, and some require everyone’s consent: tell people when you record.",

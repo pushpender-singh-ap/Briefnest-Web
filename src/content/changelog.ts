@@ -15,6 +15,40 @@ export interface ChangelogEntry {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: "0.3.1",
+    date: "2026-12-03",
+    title: "Workspace deletion and names before notes",
+    summary:
+      "Delete a workspace you no longer need. Briefnest now names speakers and the meeting before writing notes, so the summary uses those names from the start.",
+    groups: [
+      {
+        title: "Workspaces",
+        items: [
+          "Delete a workspace from Workspace Settings → General when you have more than one. Its meetings, decisions, action items, chats and recordings are removed from your Mac. Action items you moved to other workspaces stay there, and repositories, Jira and Multica issues, mailboxes and shared groups aren’t changed.",
+          "Meeting detection keeps working after you delete the workspace it saves meetings to. Where meetings go switches to Personal, or to the workspace you’re in when you have no Personal inbox. Personal now appears only once in that list.",
+        ],
+      },
+      {
+        title: "Notes",
+        items: [
+          "Speaker names are resolved before notes are written, using your profile, the conversation, the meeting screen and your team list. Unclear speakers keep their labels, and names you set yourself are kept.",
+          "With Name meetings automatically on, the meeting title is taken from the meeting app or the transcript before notes are written. Titles you typed are kept.",
+          "Choose Discard in Review to keep a meeting’s summary and full notes without adding its action items, decisions or open questions.",
+        ],
+      },
+      {
+        title: "Coding agents",
+        items: [
+          "get_issue returns a ticket’s full description, embedded media links and Jira attachment details, so a connected coding agent sees the whole ticket. Downloading an attachment can require signing in to the tracker.",
+        ],
+      },
+    ],
+    limits: [
+      "Deleting a workspace can’t be undone.",
+      "This Apple Silicon build requires macOS 15 or later and expires on 2 January 2027 at 12:55:26 UTC.",
+    ],
+  },
+  {
     version: "0.3.0",
     date: "2026-11-29",
     title: "Apple speech by default and a guided tour",

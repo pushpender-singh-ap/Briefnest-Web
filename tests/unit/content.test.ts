@@ -95,7 +95,7 @@ describe("copy", () => {
   });
 
   it("states the verified requirements", () => {
-    expect(product.version).toBe("0.3.0");
+    expect(product.version).toBe("0.3.1");
     expect(product.minimumOSLong).toBe("macOS 15 or later");
     expect(product.chip).toBe("Apple Silicon");
   });
@@ -161,6 +161,6 @@ describe("copy", () => {
   });
 
   it("shows the current release first and retains the previous release notes", () => {
-    expect(changelog.map((entry) => entry.version)).toEqual([product.version, "0.2.0", "0.1.0"]);
+    expect(changelog.map((entry) => entry.version)).toEqual([product.version, "0.3.0", "0.2.0", "0.1.0"]);
   });
 });

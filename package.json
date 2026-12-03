@@ -1,6 +1,6 @@
 {
   "name": "briefnest-website",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "The Briefnest product website: a static Next.js site.",
   "private": true,
   "engines": {
